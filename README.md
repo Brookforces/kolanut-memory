@@ -1,2 +1,14 @@
-# kolanut-memory
-Kolanut Memory, built with GoodBuild
+# Kolanut Memory
+
+**Try it:** https://kolanut-memory-363c.goodbuildit.xyz
+
+Built with [GoodBuild](https://goodbuildit.xyz) and running on [Celo](https://celo.org). Edits made in GoodBuild are pushed here automatically.
+
+## Run it on your computer
+
+You need [Node.js](https://nodejs.org).
+
+```bash
+npm install
+npm run dev
+```
